@@ -11,5 +11,5 @@ It downloads the pages in [all_pages.json](https://github.com/Reqrefusion/FreeCA
 ## [download_wiki_file.py](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/download_wiki_file.py)
 It randomly downloads all files hosted on the wiki at [all_file_usages.json](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/all_file_usages.json) and saves them in the File subfolder.
 
-## [download_wiki_file_html.py](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/download_wiki_file_html.py)
+## [download_wiki_page_html.py](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/download_wiki_page_html.py)
 It is still being developed. The purpose is to download the files in [all_pages.json](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/all_pages.json) as html, thus creating an offline copy of the wiki. The script first makes the language selection in order to reduce the file size. The inclusion of separate files and the last working date are also recorded which will be used later. There are still changes to be made to ensure the HTML is read locally, and there are issues within subfolders.
