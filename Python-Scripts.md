@@ -8,7 +8,9 @@ the wiki and saves it to [`all_pages.json`][All-Pages].
 Similarly, this script creates an [all_file_usages.json](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/all_file_usages.json) file containing all the files used in the wiki. The aim here is to provide convenience by exceeding the 500 impression limit.
 
 ## [download_wiki_page.py](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/download_wiki_page.py)
-It downloads the pages in [all_pages.json](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/all_pages.json) randomly as wikitext. Here it creates separate subfolders for languages.
+Downloads the pages found in [`all_pages.json`][All-Pages] as wikitext  
+and saves it with the appropriate path in the `wiki` folder.
+
 
 ## [download_wiki_file.py](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/blob/main/download_wiki_file.py)
 It randomly downloads all files hosted on the wiki at [`all_file_usages.json`][All-Pages] and saves them in the File subfolder.
