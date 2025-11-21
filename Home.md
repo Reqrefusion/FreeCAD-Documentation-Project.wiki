@@ -9,7 +9,7 @@ Changes made here are now instantly reflected on the wiki. This is done instantl
 
 With the current system, this repo is updated every 15 minutes and changes in the wiki are received. So, technically, it is an up-to-date copy of the wiki that can be stored as a file. The relevant PHP script added.
 
-Being constantly updated: Done with cronjop
+Being constantly updated: Done, completely. It is now fully synchronous. Data is sent and received instantly.
 
 Media: Done. And now it works both ways. Carrying out the work on a shared server unfortunately causes some security measures to be blocked. The big change in the technical drawing is probably due to sending too much data and the bot protection cannot be passed by the server. The host was contacted and they whitelisted it, but since github uses variable IP, it was not fully fixed. Frankly, I expected these operations to be done on the cheapest server without requiring anything extra, but this is really sad.
 
